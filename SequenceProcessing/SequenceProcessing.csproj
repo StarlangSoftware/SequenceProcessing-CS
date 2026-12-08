@@ -2,9 +2,9 @@
 
     <PropertyGroup>
         <TargetFramework>net11.0</TargetFramework>
-        <PackageReadmeFile>README.md</PackageReadmeFile>
         <PackageVersion>1.0.1</PackageVersion>
         <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     </PropertyGroup>
 
     <ItemGroup>
