@@ -1,12 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>netcoreapp3.1</TargetFramework>
+        <TargetFramework>net11.0</TargetFramework>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageVersion>1.0.1</PackageVersion>
+        <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="NlpToolkit-Classification" Version="1.0.7" />
-      <PackageReference Include="NlpToolkit-WordToVec" Version="1.0.5" />
+      <PackageReference Include="NlpToolkit-Classification" Version="1.0.9" />
+      <PackageReference Include="NlpToolkit-WordToVec" Version="1.0.7" />
     </ItemGroup>
 
     <ItemGroup>
